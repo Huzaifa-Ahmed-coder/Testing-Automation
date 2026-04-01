@@ -1,0 +1,12 @@
+# Run all tests in headed Chromium
+npx playwright test --project=chromium --headed
+
+# Run individual test specs in headed Chromium
+npx playwright test tests/login.spec.js --project=chromium --headed
+npx playwright test tests/search.spec.js --project=chromium --headed
+npx playwright test tests/selectHotel.spec.js --project=chromium --headed
+npx playwright test tests/booking.spec.js --project=chromium --headed
+npx playwright test tests/itinerary.spec.js --project=chromium --headed
+npx playwright test tests/logout.spec.js --project=chromium --headed
+npx playwright test tests/e2e.spec.js --project=chromium --headed
+npx playwright test tests/example.spec.js --project=chromium --headed

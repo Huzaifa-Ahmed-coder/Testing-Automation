@@ -1,0 +1,26 @@
+{
+  "ValidBooking": [
+    {
+      "first_name": "Haris",
+      "last_name": "Tester",
+      "address": "123 Automation Lane, Test City",
+      "cc_num": "1234567890123456",
+      "cc_type": "VISA",
+      "cc_exp_month": "12",
+      "cc_exp_year": "2028",
+      "cc_cvv": "123"
+    }
+  ],
+  "InvalidCreditCard": [
+    {
+      "first_name": "Haris",
+      "last_name": "Tester",
+      "address": "123 Automation Lane, Test City",
+      "cc_num": "invalid_card",
+      "cc_type": "VISA",
+      "cc_exp_month": "12",
+      "cc_exp_year": "2028",
+      "cc_cvv": "123"
+    }
+  ]
+}

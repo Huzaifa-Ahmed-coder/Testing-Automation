@@ -1,0 +1,196 @@
+Locators classified by test case
+
+tests/login.spec.js
+TC01 Valid Login ${index + 1}
+- #username
+- #password
+- #login
+- #Submit
+
+TCN01 Invalid Login ${index + 1}
+- #username
+- #password
+- #login
+- .auth_error b
+
+tests/search.spec.js
+TCP02 Valid Hotel Search ${index + 1}
+- #username
+- #password
+- #login
+- #location
+- #hotels
+- #room_type
+- #room_nos
+- #datepick_in
+- #datepick_out
+- #adult_room
+- #child_room (used when children data exists)
+- #Submit
+- #radiobutton_0
+- #continue
+
+TCN02 Search without mandatory fields
+- #username
+- #password
+- #login
+- #location
+- #Submit
+- #location_span
+
+tests/selectHotel.spec.js
+TCP03 Successful Hotel Selection
+- #username
+- #password
+- #login
+- #location
+- #hotels
+- #room_type
+- #room_nos
+- #datepick_in
+- #datepick_out
+- #adult_room
+- #child_room (used when children data exists)
+- #Submit
+- #radiobutton_0
+- #continue
+- #book_now
+
+tests/booking.spec.js
+TCP04 Successful Booking ${index + 1}
+- #username
+- #password
+- #login
+- #location
+- #hotels
+- #room_type
+- #room_nos
+- #datepick_in
+- #datepick_out
+- #adult_room
+- #child_room (used when children data exists)
+- #Submit
+- #radiobutton_0
+- #continue
+- #first_name
+- #last_name
+- #address
+- #cc_num
+- #cc_type
+- #cc_exp_month
+- #cc_exp_year
+- #cc_cvv
+- #book_now
+- #order_no
+
+TCN03 Booking with missing required fields
+- #username
+- #password
+- #login
+- #location
+- #hotels
+- #room_type
+- #room_nos
+- #datepick_in
+- #datepick_out
+- #adult_room
+- #child_room (used when children data exists)
+- #Submit
+- #radiobutton_0
+- #continue
+- #book_now
+- #first_name_span
+- #last_name_span
+- #address_span
+
+TCN04 Invalid credit card details ${index + 1}
+- #username
+- #password
+- #login
+- #location
+- #hotels
+- #room_type
+- #room_nos
+- #datepick_in
+- #datepick_out
+- #adult_room
+- #child_room (used when children data exists)
+- #Submit
+- #radiobutton_0
+- #continue
+- #first_name
+- #last_name
+- #address
+- #cc_num
+- #cc_type
+- #cc_exp_month
+- #cc_exp_year
+- #cc_cvv
+- #book_now
+- #cc_num_span
+- #order_no
+
+tests/itinerary.spec.js
+TCP06 Access Itinerary Page
+- #username
+- #password
+- #login
+- text=Booked Itinerary
+- .login_title
+
+tests/logout.spec.js
+TCP05 Successful Logout
+- #username
+- #password
+- #login
+- a[href="Logout.php"]
+- a[href="index.php"]
+- #login
+
+TCN05 Logout without login
+- #login
+
+tests/e2e.spec.js
+TCE2E Complete booking flow from Login to Itinerary and Logout
+- #username
+- #password
+- #login
+- #location
+- #hotels
+- #room_type
+- #room_nos
+- #datepick_in
+- #datepick_out
+- #adult_room
+- #child_room (used when children data exists)
+- #Submit
+- #radiobutton_0
+- #continue
+- #first_name
+- #last_name
+- #address
+- #cc_num
+- #cc_type
+- #cc_exp_month
+- #cc_exp_year
+- #cc_cvv
+- #book_now
+- #order_no
+- #my_itinerary
+- #order_id_text
+- #search_hotel_id
+- #booked_form
+- #logout
+- a[href="Logout.php"]
+- a[href="index.php"]
+
+tests/example.spec.js
+TCEX01 Has title
+- (no UI element locator used; only page title assertion)
+
+TCEX02 Get started link
+- getByRole('link', { name: 'Get started' })
+- getByRole('heading', { name: 'Installation' })
+
+Not used in current tests
+- #username_show

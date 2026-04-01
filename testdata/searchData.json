@@ -1,0 +1,16 @@
+{
+  "ValidSearch": [
+    {
+      "location": "Sydney",
+      "hotels": "Hotel Creek",
+      "room_type": "Standard",
+      "room_nos": "1 - One",
+      "datepick_in": "20/05/2026",
+      "datepick_out": "21/05/2026",
+      "adult_room": "1 - One"
+    }
+  ],
+  "EmptySearch": [
+    {}
+  ]
+}
